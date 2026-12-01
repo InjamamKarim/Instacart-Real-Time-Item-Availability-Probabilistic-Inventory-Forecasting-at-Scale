@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instacart-gtr-availability"
+version = "0.1.0"
+description = "Hierarchical G-T-R Probabilistic Item Availability Forecasting at Scale"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "xgboost>=2.0",
+    "shap>=0.44",
+    "matplotlib>=3.8",
+    "altair>=5.0",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+storytelling = [
+    "shapash>=2.8",
+    "narrashap>=0.1",
+    "pynarrative>=2.0",
+    "dstory>=0.15",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
